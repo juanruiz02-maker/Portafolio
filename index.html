@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio profesional de Juan Camilo Ruiz - Desarrollador de Software">
+    <meta name="keywords" content="Java, Python, SQL, Desarrollador, Portfolio">
+    <title>Juan Camilo Ruiz | Software Developer</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background: linear-gradient(90deg, #1e293b 0%, #1a1f35 100%); border-bottom: 2px solid #6366f1;">
+        <div class="container-lg">
+            <a class="navbar-brand fw-bold" href="#inicio" title="Juan Camilo Ruiz Arteaga">
+                <i class="fas fa-code me-2"></i>JCR<span style="color: #06b6d4;">_DEV</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-2">
+                    <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certificados">Certificados</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section py-5 py-lg-6 text-white">
+        <div class="container-lg">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <div class="mb-4">
+                        <span class="badge bg-primary mb-3">🚀 Software Development Trainee</span>
+                        <h1 class="display-4 fw-bold mb-2" style="color: #1e293b;">Juan Camilo Ruiz Arteaga</h1>
+                        <p class="fs-6 text-secondary mb-4">
+                            <i class="fas fa-map-marker-alt text-primary me-2"></i>
+                            Bogotá, Colombia
+                        </p>
+                        <p class="fs-5 text-secondary mb-4">
+                            Trainee en desarrollo de software con habilidades técnicas en <span class="text-primary fw-bold">Java</span>, <span class="text-primary fw-bold">SQL</span> y <span class="text-primary fw-bold">Python</span>. 
+                            Conocimientos en desarrollo web con <span class="text-primary fw-bold">HTML</span>, <span class="text-primary fw-bold">CSS</span> y <span class="text-primary fw-bold">JavaScript</span>. 
+                            Actualmente estudiando para ser <span class="text-primary fw-bold">DevOps Engineer</span>. 
+                            Profesional resiliente, comprometido y honesto con gran actitud hacia el aprendizaje y crecimiento en la industria tecnológica.
+                        </p>
+                        <div class="d-flex gap-3 flex-wrap">
+                            <a href="#certificados" class="btn btn-primary btn-lg px-5">Ver Certificados</a>
+                            <a href="#contacto" class="btn btn-outline-primary btn-lg px-5">Contactar</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 d-flex align-items-center justify-content-center">
+                    <div class="hero-image-container">
+                        <div class="profile-frame">
+                            <img src="portafolio.jpg" alt="Juan Camilo Ruiz Arteaga" class="hero-image" onerror="this.src='https://via.placeholder.com/220?text=Juan+Camilo'">
+                        </div>
+                        <div class="mt-4 text-center">
+                            <span class="badge bg-success me-2"><i class="fas fa-code me-1"></i>Active</span>
+                            <span class="badge bg-info"><i class="fas fa-graduation-cap me-1"></i>CESDE</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Certificates Section -->
+    <section id="certificados" class="certificates-section py-5">
+        <div class="container-lg">
+            <h2 class="section-title mb-5">Certificados y Formación</h2>
+            
+            <div class="row g-4">
+                <!-- Certificate 1 -->
+                <div class="col-md-6 col-lg-6">
+                    <a href="certificados/Catedra Ser Emprendor.pdf" target="_blank" style="text-decoration: none;">
+                    <div class="certificate-card" style="cursor: pointer;">
+                        <div class="certificate-header">
+                            <div class="certificate-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="certificate-info">
+                                <h5 class="fw-bold mb-1">Cátedra Ser Emprendedor</h5>
+                                <p class="text-secondary mb-0 small">
+                                    <i class="fas fa-building me-1 text-primary"></i>CESDE
+                                </p>
+                            </div>
+                        </div>
+                        <div class="certificate-body">
+                            <p class="text-secondary mb-2">Formación en liderazgo empresarial y mentalidad emprendedora</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-light text-dark"><i class="fas fa-clock me-1"></i>12 horas</span>
+                                <small class="text-muted">Dic 2025</small>
+                            </div>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+
+                <!-- Certificate 2 -->
+                <div class="col-md-6 col-lg-6">
+                    <a href="certificados/Curso En Excel Desde Cero.pdf" target="_blank" style="text-decoration: none;">
+                    <div class="certificate-card" style="cursor: pointer;">
+                        <div class="certificate-header">
+                            <div class="certificate-icon">
+                                <i class="fas fa-table"></i>
+                            </div>
+                            <div class="certificate-info">
+                                <h5 class="fw-bold mb-1">Curso en Excel desde Cero</h5>
+                                <p class="text-secondary mb-0 small">
+                                    <i class="fas fa-building me-1 text-primary"></i>Escuela Empresarial CESDE
+                                </p>
+                            </div>
+                        </div>
+                        <div class="certificate-body">
+                            <p class="text-secondary mb-2">Dominio completo de Excel: fórmulas, gráficos y análisis de datos</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-light text-dark"><i class="fas fa-clock me-1"></i>34 horas</span>
+                                <small class="text-muted">Dic 2025</small>
+                            </div>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+
+                <!-- Certificate 3 -->
+                <div class="col-md-6 col-lg-6">
+                    <a href="certificados/Curso En Gestion De Las Emociones.pdf" target="_blank" style="text-decoration: none;">
+                    <div class="certificate-card" style="cursor: pointer;">
+                        <div class="certificate-header">
+                            <div class="certificate-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="certificate-info">
+                                <h5 class="fw-bold mb-1">Curso en Gestión de las Emociones</h5>
+                                <p class="text-secondary mb-0 small">
+                                    <i class="fas fa-building me-1 text-primary"></i>Escuela Empresarial CESDE
+                                </p>
+                            </div>
+                        </div>
+                        <div class="certificate-body">
+                            <p class="text-secondary mb-2">Inteligencia emocional y desarrollo personal para entornos profesionales</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-light text-dark"><i class="fas fa-clock me-1"></i>16 horas</span>
+                                <small class="text-muted">Dic 2025</small>
+                            </div>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+
+                <!-- Certificate 4 -->
+                <div class="col-md-6 col-lg-6">
+                    <a href="certificados/Curso En Redaccion Y Ortografia.pdf" target="_blank" style="text-decoration: none;">
+                    <div class="certificate-card" style="cursor: pointer;">
+                        <div class="certificate-header">
+                            <div class="certificate-icon">
+                                <i class="fas fa-pen"></i>
+                            </div>
+                            <div class="certificate-info">
+                                <h5 class="fw-bold mb-1">Curso en Redacción y Ortografía</h5>
+                                <p class="text-secondary mb-0 small">
+                                    <i class="fas fa-building me-1 text-primary"></i>Escuela Empresarial CESDE
+                                </p>
+                            </div>
+                        </div>
+                        <div class="certificate-body">
+                            <p class="text-secondary mb-2">Comunicación escrita profesional y dominio del idioma español</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-light text-dark"><i class="fas fa-clock me-1"></i>30 horas</span>
+                                <small class="text-muted">Dic 2025</small>
+                            </div>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact-section py-5" style="background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);">
+        <div class="container-lg">
+            <h2 class="section-title mb-5 text-center">Hablemos</h2>
+            
+            <div class="row g-4 mb-5">
+                <div class="col-md-6 col-lg-3">
+                    <div class="contact-card text-center">
+                        <div class="contact-icon mb-3">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Email</h5>
+                        <a href="mailto:11.juancamiloruiz@gmail.com" class="text-primary text-decoration-none">
+                            11.juancamiloruiz@gmail.com
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="contact-card text-center">
+                        <div class="contact-icon mb-3">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">WhatsApp</h5>
+                        <a href="https://wa.me/573123107898" target="_blank" class="text-primary text-decoration-none">
+                            +57 312 310 7898
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="contact-card text-center">
+                        <div class="contact-icon mb-3">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">GitHub</h5>
+                        <a href="https://github.com/JJJuaNNNRRRuiZZZ" target="_blank" class="text-primary text-decoration-none">
+                            Ver Perfil
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <form class="contact-form" id="contactForm">
+                        <div class="mb-3">
+                            <input type="text" class="form-control form-control-lg" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control form-control-lg" placeholder="Tu email" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control form-control-lg" rows="5" placeholder="Tu mensaje" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg w-100">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4" style="background: linear-gradient(90deg, #1e293b 0%, #1a1f35 100%); border-top: 2px solid #6366f1;">
+        <div class="container-lg text-center">
+            <p class="text-secondary mb-3">
+                Diseñado y desarrollado por <span style="color: #06b6d4; font-weight: bold;">Juan Camilo Ruiz Arteaga</span>
+            </p>
+            <div class="d-flex gap-3 justify-content-center mb-3">
+                <a href="https://github.com/JJJuaNNNRRRuiZZZ" target="_blank" class="footer-link" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://wa.me/573123107898" target="_blank" class="footer-link" title="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+            <p class="text-muted small mb-0">© 2026 Juan Camilo Ruiz Arteaga. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/573123107898" target="_blank" class="whatsapp-float" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
